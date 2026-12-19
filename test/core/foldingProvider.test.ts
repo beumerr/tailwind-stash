@@ -604,9 +604,12 @@ function collapsedCount(editor: { _decorationCalls: { decorations: unknown[] }[]
   return calls.at(-1)?.decorations.length ?? 0
 }
 
+function caretAt(character: number, line = 0): Selection {
+  return new Selection(new Position(line, character))
+}
+
 describe("shouldExpandForSelection", () => {
   const classRange = new Range(new Position(0, VALUE_START), new Position(0, VALUE_END))
-  const caretAt = (character: number, line = 0) => new Selection(new Position(line, character))
 
   describe("line behavior", () => {
     it("expands from anywhere on the line, including before the class string", () => {
