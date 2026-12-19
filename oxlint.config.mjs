@@ -107,6 +107,9 @@ export default defineConfig({
     // ── Category overrides (disable unhelpful rules from categories) ─
     "import-x/no-unassigned-import": "off",
     "no-negated-condition": "off",
+    // Codebase deliberately uses leading underscores (VS Code _onDidX emitter
+    // idiom, test mock backing fields); oxlint 1.78 pulled this into a category.
+    "no-underscore-dangle": "off",
     "no-unused-vars": "off",
     "react/no-array-index-key": "off",
     "unicorn/no-array-sort": "off",

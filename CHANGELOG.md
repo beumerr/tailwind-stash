@@ -4,6 +4,15 @@ All notable changes to the Tailwind Stash extension will be documented in this f
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.3.1] - 2026-12-19
+
+### Internal
+
+- Bundled the pending Dependabot updates: `oxlint` (1.58 → 1.78), `oxfmt` (0.43 → 0.63), `vitest` and `@vitest/coverage-v8` (→ 4.1.10), `tailwindcss` and `@tailwindcss/cli` (→ 4.3.3), `preact` (→ 10.29.8), `esbuild` (→ 0.28.2), `tsx` (→ 4.23.12), `@vscode/test-electron` (2 → 3), `eslint-plugin-perfectionist` (→ 5.10.1), `eslint-plugin-better-tailwindcss` (→ 4.7.0), and the `actions/checkout` and `actions/setup-node` workflow actions (6 → 7)
+- Disabled `no-underscore-dangle`, which `oxlint` 1.78 newly pulled into an enabled category, to preserve the deliberate leading-underscore convention (the VS Code `_onDidX` emitter idiom and test-mock backing fields)
+- Hoisted a test helper to satisfy `unicorn/consistent-function-scoping`
+- Grouped Dependabot updates into a single monthly pull request per ecosystem to reduce churn
+
 ## [0.3.0] - 2026-08-17
 
 ### Changed
